@@ -126,7 +126,7 @@ The dashboard is structured into a streamlined, uncluttered layout:
 5. **Sales vs. Profit by Category (Bar & Column Charts):** Immediately contrasts Technology's stellar profitability against Furniture's razor-thin margins.
 6. **Top 10 Products by Revenue (Horizontal Bar Chart):** Utilizes dynamic **Top N** filtering driven by the Canon imageCLASS Copier ($61.6K).
 
-*(Add dashboard screenshot here: `assets/dashboard_overview.png`)*
+*(Add dashboard screenshot here: `"D:\Data analysis\superstore_sales_analysis\Dashboard_overview.png"`)*
 
 ---
 
